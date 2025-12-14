@@ -14,4 +14,5 @@
 [Como passar camisa social](https://www.youtube.com/watch?v=dbtXW6h1Grc) <br>
 [COMO PASSAR CAMISA SOCIAL RÁPIDO E FÁCIL](https://www.youtube.com/watch?v=iU6IKJwMoAw) <br>
 [Passo a Passo de Como Passar Calça Social](https://www.youtube.com/watch?v=FRfhxNHkbLQ) <br>
+[Segredos da Lavanderia - Como lavar Toalhas](https://www.youtube.com/watch?v=7L2uFdEkG3A) <br>
 
