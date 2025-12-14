@@ -8,6 +8,7 @@
 [Segredos para passar Roupa](https://www.youtube.com/shorts/20wya5zMu78) <br>
 [PRINCIPAIS ERROS DE PASSADORIA | Casa Insana - Livia Pinna](https://www.youtube.com/watch?v=0HDeOX4dpM0) <br>
 [APRENDA A PASSAR CALÇA E CAMISA SOCIAL - TATI LOBATO](https://www.youtube.com/watch?v=f7TZj-mxQho) <br>
+[Curso de passar roupas](https://aprendacomlia.com.br/) <br>
 
 **Dia a dia**
 
