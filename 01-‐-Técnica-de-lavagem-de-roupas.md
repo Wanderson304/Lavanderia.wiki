@@ -4,6 +4,7 @@
 [Dica para facilitar a passadoria](https://www.youtube.com/shorts/V4Ac07yshFE) <br>
 [10 DICAS BÁSICAS PARA SE LAVAR ROUPA](https://www.youtube.com/watch?v=U0uy-z3auRc) <br>
 [7 SEGREDOS DE COMO LAVAR ROUPA COM PERFEIÇÃO | FLÁVIA FERRARI](https://www.youtube.com/watch?v=icjXwxstJKI) <br>
+[TIRANDO O CHEIRO DE SUOR DAS ROUPAS | REMOVING SWEAT ODOR FROM CLOTHES](https://www.youtube.com/watch?v=smR1tNydcIM) <br>
 
 **Lavagem diversas**
 
