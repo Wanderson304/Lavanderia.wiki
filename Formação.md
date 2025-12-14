@@ -16,3 +16,8 @@
 
 Obs: ao final dos curso buscar mentoria individual com o @metodolavaepassa ou outra pessoal
 
+**Outros**
+
+[Fiz duas prateleiras na lavanderia](https://www.youtube.com/watch?v=IKyG-owNVFs) <br>
+[Modelo de recepção para lavanderia](https://www.youtube.com/shorts/rubMjPScnCE) <br>
+
