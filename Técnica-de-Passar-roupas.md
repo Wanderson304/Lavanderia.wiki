@@ -1,4 +1,4 @@
-**Passadoria**
+**Técnica de Passar roupas**
 
 [Qual valor para passar roupas](https://www.youtube.com/watch?v=Tc35oyZkX7c) <br>
 [Como Passar Roupas](https://www.youtube.com/watch?v=8pgtZYTGTm0) <br>
