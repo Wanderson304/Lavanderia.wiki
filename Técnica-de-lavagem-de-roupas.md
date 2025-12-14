@@ -8,3 +8,4 @@
 **Lavagem diversas**
 
 [Lavando jaqueta puffer](https://www.youtube.com/shorts/4IxxLaVA8xA) <br>
+[COMO ELIMINAR O MAU CHEIRO DE TOALHAS!!](https://www.youtube.com/watch?v=qIFaKprJjcY) <br>
