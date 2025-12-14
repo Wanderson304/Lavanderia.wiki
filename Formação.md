@@ -22,4 +22,5 @@ Não vamos montar a self-service mas faça o curso
 
 [Fiz duas prateleiras na lavanderia](https://www.youtube.com/watch?v=IKyG-owNVFs) <br>
 [Modelo de recepção para lavanderia](https://www.youtube.com/shorts/rubMjPScnCE) <br>
+[Modelo area de secagem e passar roupas](https://www.instagram.com/p/C5gY_ZYgFTk/) <br>
 
