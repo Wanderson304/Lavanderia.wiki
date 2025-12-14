@@ -7,6 +7,7 @@
 [COMO NÃO MISTURAR AS ROUPAS DOS CLIENTES NA LAVANDERIA](https://www.youtube.com/watch?v=qe7wDGVx2-M) <br>
 [O dia a dia no tanque da  Lavanderia](https://www.youtube.com/watch?v=zp3Q_LR-mZs&list=PLaB45KssIXmOY_Wk1m85h4chRl0Ryo_FE) <br>
 [PRODUTOS QUE USO NA MINHA LAVANDERIA](https://www.youtube.com/watch?v=CofChAO414I) - [[Muito importante]] <br>
+[Diga Adeus às Toalhas Ásperas! Dicas Infalíveis para Maciez](https://www.youtube.com/watch?v=JsrDVkxG-WU) <br>
 
 [A AULA DE LAVANDERIA QUE VOCÊ PRECISA PRA CUIDAR BEM DAS SUAS ROUPAS: ROTINA E DICAS PRÁTICAS](https://www.youtube.com/watch?v=l5hzy_0CvFc) <br>
 [Curso Online de Lavadeira e Passadeira com Certificado](https://www.portaleduca.com.br/cursos/lavadeira-e-passadeira-?campaignid=20046422793&gclid=CjwKCAiA3fnJBhAgEiwAyqmY5enSZawOwHjfm4iA2j3DbmnQEvSSUtQsI8JeZhP0YtYa2pwp51ZjfhoCT54QAvD_BwE&gad_source=1&gad_campaignid=20046422793&gbraid=0AAAAADn9FVK0-LYw25ERtxauuvz-0MODA&gclid=CjwKCAiA3fnJBhAgEiwAyqmY5enSZawOwHjfm4iA2j3DbmnQEvSSUtQsI8JeZhP0YtYa2pwp51ZjfhoCT54QAvD_BwE) <br>
