@@ -18,4 +18,5 @@
 [Passo a Passo de Como Passar Calça Social](https://www.youtube.com/watch?v=FRfhxNHkbLQ) <br>
 [Como passar calça social](https://www.youtube.com/shorts/wXUDpc67BuI) <br>
 [Segredos da Lavanderia - Como lavar Toalhas](https://www.youtube.com/watch?v=7L2uFdEkG3A) <br>
+[Como passar toalhas de banho](https://www.youtube.com/shorts/qa05_yt3Ck4) <br>
 
