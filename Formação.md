@@ -13,3 +13,5 @@
 [Lavanderia Self-Service: Qual a melhor MÁQUINA](https://www.youtube.com/watch?v=TncwIYIcJiA) <br>
 [Erros de quem abre uma lavanderia com franquia x Quem abre sozinho](https://www.youtube.com/watch?v=BSfhYJQwStM) <br>
 
+Obs: ao final dos curso buscar mentoria individual com o @metodolavaepassa ou outra pessoal
+
