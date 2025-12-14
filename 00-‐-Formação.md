@@ -24,7 +24,7 @@ Não vamos montar a self-service mas faça o curso
 
 **Outros**
 
-[base d epreços](https://lavanderiamagicclean.com.br/precos)) - Ajustar conforme a região <br>
+[base d epreços](https://lavanderiamagicclean.com.br/precos) - Ajustar conforme a região <br>
 [Fiz duas prateleiras na lavanderia](https://www.youtube.com/watch?v=IKyG-owNVFs) <br>
 [Modelo de recepção para lavanderia](https://www.youtube.com/shorts/rubMjPScnCE) <br>
 [Modelo area de secagem e passar roupas](https://www.instagram.com/p/C5gY_ZYgFTk/) <br>
