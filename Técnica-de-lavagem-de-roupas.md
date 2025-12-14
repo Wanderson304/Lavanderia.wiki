@@ -1,0 +1,10 @@
+**Técnica de lavagem de roupas**
+
+[10 IDEIAS GENIAIS PRA ORGANIZAR LAVANDERIA PEQUENA – FÁCIL E FUNCIONAL! Organize sem Frescuras](https://www.youtube.com/watch?v=ywlBYWi74C4) <br>
+[Dica para facilitar a passadoria](https://www.youtube.com/shorts/V4Ac07yshFE) <br>
+[10 DICAS BÁSICAS PARA SE LAVAR ROUPA](https://www.youtube.com/watch?v=U0uy-z3auRc) <br>
+[7 SEGREDOS DE COMO LAVAR ROUPA COM PERFEIÇÃO | FLÁVIA FERRARI](https://www.youtube.com/watch?v=icjXwxstJKI) <br>
+
+**Lavagem diversas**
+
+[Lavando jaqueta puffer](https://www.youtube.com/shorts/4IxxLaVA8xA) <br>
