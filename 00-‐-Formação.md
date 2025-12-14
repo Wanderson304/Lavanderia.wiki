@@ -1,6 +1,6 @@
 **Formação**
 
-[MINI CURSO GRÁTIS: COMO MONTAR LAVANDERIA AUTOATENDIMENTO](https://www.youtube.com/watch?v=Bkr9_O3tE2w) <br>
+[MINI CURSO GRÁTIS: COMO MONTAR LAVANDERIA AUTOATENDIMENTO](https://www.youtube.com/watch?v=Bkr9_O3tE2w) - ... <br>
 [COMO MONTAR UMA LAVANDERIA](https://hotmart.com/pt-br/marketplace/produtos/como-montar-uma-lavanderia/I64756738P) <br>
 [DICAS DE MAQUINÁRIO PARA QUEM QUER ABRIR UMA LAVANDERIA SIMPLES](https://www.youtube.com/watch?v=6wEiDwAvhJM) <br>
 [12 dicas práticas de lavanderia que farão uma enorme diferença na sua rotina de lavar roupas](https://www.youtube.com/watch?v=v_oqW-_T5as) <br>
