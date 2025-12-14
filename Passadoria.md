@@ -1,0 +1,17 @@
+**Passadoria**
+
+[Qual valor para passar roupas](https://www.youtube.com/watch?v=Tc35oyZkX7c) <br>
+[Como Passar Roupas](https://www.youtube.com/watch?v=8pgtZYTGTm0) <br>
+[Lavanderia simples e fácil.(Sistema de Passadoria )](https://www.youtube.com/watch?v=Z_aUK-UKnXM) <br>
+[Curso de Passadoria - Equipe Soluções](https://www.youtube.com/watch?v=cfBfbM5FjL0&list=PL_Tkxq7R1Apeh-rSvQRwsS4sqPcvVr3W_) <br>
+[Segredos para passar Roupa](https://www.youtube.com/shorts/20wya5zMu78) <br>
+[PRINCIPAIS ERROS DE PASSADORIA | Casa Insana - Livia Pinna](https://www.youtube.com/watch?v=0HDeOX4dpM0) <br>
+[APRENDA A PASSAR CALÇA E CAMISA SOCIAL - TATI LOBATO](https://www.youtube.com/watch?v=f7TZj-mxQho) <br>
+
+**Dia a dia**
+
+[COMO PASSAR TERNO- APRENDA A PASSAR TERNO RÁPIDO E FÁCIL](https://www.youtube.com/watch?v=r5Q-mUtyXcU) <br>
+[Como passar camisa social](https://www.youtube.com/watch?v=dbtXW6h1Grc) <br>
+[COMO PASSAR CAMISA SOCIAL RÁPIDO E FÁCIL](https://www.youtube.com/watch?v=iU6IKJwMoAw) <br>
+[Passo a Passo de Como Passar Calça Social](https://www.youtube.com/watch?v=FRfhxNHkbLQ) <br>
+
