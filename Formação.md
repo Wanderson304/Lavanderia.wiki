@@ -12,6 +12,7 @@
 
 [Lavanderia Self-Service: Qual a melhor MÁQUINA](https://www.youtube.com/watch?v=TncwIYIcJiA) <br>
 [Erros de quem abre uma lavanderia com franquia x Quem abre sozinho](https://www.youtube.com/watch?v=BSfhYJQwStM) <br>
+[passo a passo completo e validado para montar sua lavanderia self-service do zero!](https://metodolavanderialucrativa.com.br/checklist-completo/?utm_source=FB&utm_campaign=%5BD%5D%5BCHECKLIST%5D%5BTESTE%5D%5BAD%20-%2014%5D%5B11%2F12%2F25%5D%7C120237025487690244&utm_medium=%5BAD%5D%5B14%5D%5B1%5D%7C120237025487670244&utm_content=%5BAD%5D%5B14%5D%7C120237025487700244&utm_term=Instagram_Feed&utm_id=120237025487690244&fbclid=PAb21jcAOrvflleHRuA2FlbQEwAGFkaWQBqyrwDX6gxHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp0aB73bB8ANcgA1KSPFcJyj1-Hsz7_ggzJAbmh5dygY3S9cThm8J8bq5kBhr_aem_qb7yeruG9CAC_2CR2WbPAQ) - Não vamos montar Self-Service, mas esse curso ensina sobre como montar a lavanderia<br>
 
 Obs: ao final dos curso buscar mentoria individual com o @metodolavaepassa ou outra pessoal
 
