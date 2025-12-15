@@ -12,6 +12,7 @@
 [Qual é o MELHOR FERRO DE PASSAR ROUPA À VAPOR Custo x Benefício? Confira quais são os 5 Melhores!](https://www.youtube.com/watch?v=HrdIDPXNY5E) <br>
 [PRODUTOS QUE USO NA MINHA LAVANDERIA](https://www.youtube.com/watch?v=CofChAO414I) - [[Muito importante]] <br>
 [Diga Adeus às Toalhas Ásperas! Dicas Infalíveis para Maciez](https://www.youtube.com/watch?v=JsrDVkxG-WU) <br>
+[Equipamentos e Acessórios]() <br>
 
 [A AULA DE LAVANDERIA QUE VOCÊ PRECISA PRA CUIDAR BEM DAS SUAS ROUPAS: ROTINA E DICAS PRÁTICAS](https://www.youtube.com/watch?v=l5hzy_0CvFc) <br>
 [Curso Online de Lavadeira e Passadeira com Certificado](https://www.portaleduca.com.br/cursos/lavadeira-e-passadeira-?campaignid=20046422793&gclid=CjwKCAiA3fnJBhAgEiwAyqmY5enSZawOwHjfm4iA2j3DbmnQEvSSUtQsI8JeZhP0YtYa2pwp51ZjfhoCT54QAvD_BwE&gad_source=1&gad_campaignid=20046422793&gbraid=0AAAAADn9FVK0-LYw25ERtxauuvz-0MODA&gclid=CjwKCAiA3fnJBhAgEiwAyqmY5enSZawOwHjfm4iA2j3DbmnQEvSSUtQsI8JeZhP0YtYa2pwp51ZjfhoCT54QAvD_BwE) <br>
