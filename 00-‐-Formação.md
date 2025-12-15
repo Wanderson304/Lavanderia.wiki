@@ -5,6 +5,7 @@
 [DICAS DE MAQUINÁRIO PARA QUEM QUER ABRIR UMA LAVANDERIA SIMPLES](https://www.youtube.com/watch?v=6wEiDwAvhJM) <br>
 [12 dicas práticas de lavanderia que farão uma enorme diferença na sua rotina de lavar roupas](https://www.youtube.com/watch?v=v_oqW-_T5as) <br>
 [COMO NÃO MISTURAR AS ROUPAS DOS CLIENTES NA LAVANDERIA](https://www.youtube.com/watch?v=qe7wDGVx2-M) <br>
+[Qual é o LUCRO MÉDIO do meu NEGÓCIO? CUSTOS e LUCRO - Lavanderia Autoatendimento](https://www.youtube.com/watch?v=zHcdGGterHQ) <br>
 
 [O dia a dia no tanque da  Lavanderia](https://www.youtube.com/watch?v=zp3Q_LR-mZs&list=PLaB45KssIXmOY_Wk1m85h4chRl0Ryo_FE) <br>
 [QUAL O MELHOR FERRO DE PASSAR ROUPAS ?- APRENDA COM TATI LOBATO](https://www.youtube.com/watch?v=sWO5JWN5BQc) <br>
