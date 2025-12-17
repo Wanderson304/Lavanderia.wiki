@@ -3,6 +3,7 @@
 [MINI CURSO GRÁTIS: COMO MONTAR LAVANDERIA AUTOATENDIMENTO](https://www.youtube.com/watch?v=Bkr9_O3tE2w) - OK <br>
 [COMO MONTAR UMA LAVANDERIA](https://hotmart.com/pt-br/marketplace/produtos/como-montar-uma-lavanderia/I64756738P) - ... <br>
 [Curso de passar roupas](https://aprendacomlia.com.br/) <br>
+[Lavanderia caseira](https://www.lavanderiacaseira.com/) <br>
 
 [DICAS DE MAQUINÁRIO PARA QUEM QUER ABRIR UMA LAVANDERIA SIMPLES](https://www.youtube.com/watch?v=6wEiDwAvhJM) <br>
 [12 dicas práticas de lavanderia que farão uma enorme diferença na sua rotina de lavar roupas](https://www.youtube.com/watch?v=v_oqW-_T5as) <br>
@@ -25,7 +26,9 @@
 [Lavanderia Self-Service: Qual a melhor MÁQUINA](https://www.youtube.com/watch?v=TncwIYIcJiA) <br>
 [Erros de quem abre uma lavanderia com franquia x Quem abre sozinho](https://www.youtube.com/watch?v=BSfhYJQwStM) <br>
 
-Não vamos montar a self-service mas faça o curso
+[[Até aqui já dá para começar um negocio]]
+
+Cursos avançados
 
 [Curso de lavanderia - Avançado](https://sun.eduzz.com/2251499) - Muito importante fazer esse curso  <br>
 [Passo a passo completo e validado para montar sua lavanderia self-service do zero!](https://metodolavanderialucrativa.com.br/checklist-completo/?utm_source=FB&utm_campaign=%5BD%5D%5BCHECKLIST%5D%5BTESTE%5D%5BAD%20-%2014%5D%5B11%2F12%2F25%5D%7C120237025487690244&utm_medium=%5BAD%5D%5B14%5D%5B1%5D%7C120237025487670244&utm_content=%5BAD%5D%5B14%5D%7C120237025487700244&utm_term=Instagram_Feed&utm_id=120237025487690244&fbclid=PAb21jcAOrvflleHRuA2FlbQEwAGFkaWQBqyrwDX6gxHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp0aB73bB8ANcgA1KSPFcJyj1-Hsz7_ggzJAbmh5dygY3S9cThm8J8bq5kBhr_aem_qb7yeruG9CAC_2CR2WbPAQ) - Para conhecer Técnicas <br>
