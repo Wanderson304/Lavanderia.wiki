@@ -9,6 +9,7 @@
 [PRINCIPAIS ERROS DE PASSADORIA | Casa Insana - Livia Pinna](https://www.youtube.com/watch?v=0HDeOX4dpM0) <br>
 [APRENDA A PASSAR CALÇA E CAMISA SOCIAL - TATI LOBATO](https://www.youtube.com/watch?v=f7TZj-mxQho) <br>
 [Curso de passar roupas](https://aprendacomlia.com.br/) <br>
+[ROUPAS PERFUMADAS COMO NA LAVANDERIA | SCENTED CLOTHES LIKE A LAUNDRY](https://www.youtube.com/watch?v=5eH70aSa-L0) - [[Muito importante]] <br>
 
 **Dia a dia**
 
