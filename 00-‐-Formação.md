@@ -1,8 +1,8 @@
 **Formação**
 
 [MINI CURSO GRÁTIS: COMO MONTAR LAVANDERIA AUTOATENDIMENTO](https://www.youtube.com/watch?v=Bkr9_O3tE2w) - OK <br>
-[COMO MONTAR UMA LAVANDERIA](https://hotmart.com/pt-br/marketplace/produtos/como-montar-uma-lavanderia/I64756738P) - ... <br>
-[Lavanderia caseira e profissional](https://www.lavanderiacaseira.com/) <br>
+[COMO MONTAR UMA LAVANDERIA](https://hotmart.com/pt-br/marketplace/produtos/como-montar-uma-lavanderia/I64756738P) - OK <br>
+[Lavanderia caseira e profissional](https://www.lavanderiacaseira.com/) - ... <br>
 [Curso de passar roupas - Avançado](https://aprendacomlia.com.br/) <br>
 
 [Curso online Planejando o sucesso de sua lavanderia](https://hotmart.com/pt-br/marketplace/produtos/planejando-o-sucesso-de-sua-lavanderia/H48880632A) <br>
