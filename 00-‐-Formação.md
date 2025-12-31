@@ -4,7 +4,7 @@
 [COMO MONTAR UMA LAVANDERIA](https://hotmart.com/pt-br/marketplace/produtos/como-montar-uma-lavanderia/I64756738P) - OK <br>
 [Lavanderia caseira e profissional](https://www.lavanderiacaseira.com/) - ... <br>
 [Curso de passar roupas - Avançado](https://aprendacomlia.com.br/) <br>
-[Curso Completo de Lavanderia Doméstica: Técnicas Profissionais <br>
+[Curso Completo de Lavanderia Doméstica: Técnicas Profissionais](https://jackson1765297276.hotmart.host/curso-completo-de-lavanderia-domestica-tecnicas-profissionais-para-quem-cuida-dos-tecidos-94e65258-2d79-4d71-b9ab-4966adb91c6f) <br>
 
 [Curso online Planejando o sucesso de sua lavanderia](https://hotmart.com/pt-br/marketplace/produtos/planejando-o-sucesso-de-sua-lavanderia/H48880632A) <br>
 [Marketing para lavanderia]() <br>
