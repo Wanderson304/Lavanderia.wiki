@@ -24,9 +24,7 @@
 
 [ROUPAS PERFUMADAS COMO NA LAVANDERIA | SCENTED CLOTHES LIKE A LAUNDRY](https://www.youtube.com/watch?v=5eH70aSa-L0) - [[Muito importante]] <br>
 [A AULA DE LAVANDERIA QUE VOCÊ PRECISA PRA CUIDAR BEM DAS SUAS ROUPAS: ROTINA E DICAS PRÁTICAS](https://www.youtube.com/watch?v=l5hzy_0CvFc) <br>
-[Curso Online de Lavadeira e Passadeira com Certificado](https://www.portaleduca.com.br/cursos/lavadeira-e-passadeira-?campaignid=20046422793&gclid=CjwKCAiA3fnJBhAgEiwAyqmY5enSZawOwHjfm4iA2j3DbmnQEvSSUtQsI8JeZhP0YtYa2pwp51ZjfhoCT54QAvD_BwE&gad_source=1&gad_campaignid=20046422793&gbraid=0AAAAADn9FVK0-LYw25ERtxauuvz-0MODA&gclid=CjwKCAiA3fnJBhAgEiwAyqmY5enSZawOwHjfm4iA2j3DbmnQEvSSUtQsI8JeZhP0YtYa2pwp51ZjfhoCT54QAvD_BwE) <br>
 [Procedimentos Operacionais da Lavanderia Hoteleira](https://www.youtube.com/watch?v=hq95qzKdZi4) <br>
-[Curso de Técnicas de Lavanderia e Passadoria](https://hotmart.com/pt-br/marketplace/produtos/curso-de-tecnicas-de-lavanderia-e-passadoria/D69745765J) <br>
 
 [Lavanderia Self-Service: Qual a melhor MÁQUINA](https://www.youtube.com/watch?v=TncwIYIcJiA) <br>
 [Erros de quem abre uma lavanderia com franquia x Quem abre sozinho](https://www.youtube.com/watch?v=BSfhYJQwStM) <br>
