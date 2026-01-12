@@ -9,6 +9,7 @@
 
 **Lavagem diversas**
 
+[COMO LAVAR CALÇAS JEANS](https://www.youtube.com/watch?v=rHVDChbqu50) <br>
 [Lavando jaqueta puffer](https://www.youtube.com/shorts/4IxxLaVA8xA) <br>
 [COMO ELIMINAR O MAU CHEIRO DE TOALHAS!!](https://www.youtube.com/watch?v=qIFaKprJjcY) <br>
 [TOALHAS DE BANHO MACIAS, LIMPAS E PERFUMADAS NA MÁQUINA DE LAVAR | DICA SIMPLES E PRÁTICA](https://www.youtube.com/watch?v=UiiWxl0VPvE) <br>
